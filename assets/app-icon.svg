@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">WA Blast Manager Icon</title>
+  <desc id="desc">Green rounded square with a messaging dashboard motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#25D366" />
+      <stop offset="100%" stop-color="#128C7E" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)" />
+  <rect x="228" y="220" width="568" height="584" rx="86" fill="#0f1729" opacity="0.16" />
+  <rect x="252" y="196" width="520" height="560" rx="72" fill="#ffffff" />
+  <rect x="312" y="270" width="168" height="168" rx="32" fill="#128C7E" />
+  <rect x="544" y="278" width="156" height="30" rx="15" fill="#cbd5e1" />
+  <rect x="544" y="336" width="124" height="30" rx="15" fill="#cbd5e1" />
+  <rect x="544" y="394" width="104" height="30" rx="15" fill="#cbd5e1" />
+  <rect x="312" y="496" width="388" height="38" rx="19" fill="#e2e8f0" />
+  <rect x="312" y="568" width="388" height="38" rx="19" fill="#e2e8f0" />
+  <rect x="312" y="640" width="260" height="38" rx="19" fill="#e2e8f0" />
+  <path d="M402 322h-24v-24a22 22 0 0 0-44 0v24h-24a22 22 0 0 0 0 44h24v24a22 22 0 0 0 44 0v-24h24a22 22 0 0 0 0-44z" fill="#ffffff" />
+  <circle cx="708" cy="716" r="72" fill="#25D366" />
+  <path d="M676 716c16 22 35 38 58 48 9 4 20 1 25-8l15-25c4-7 2-16-4-21l-20-15c-6-5-15-5-22 0l-8 6c-12-7-22-16-31-27-9-10-16-21-22-32l8-9c6-7 7-17 2-25l-14-22c-5-7-14-10-22-7l-27 10c-10 4-16 14-14 25 5 34 21 67 46 102z" fill="#ffffff" />
+</svg>

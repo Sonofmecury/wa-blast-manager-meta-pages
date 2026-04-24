@@ -1,0 +1,36 @@
+WA BLAST MANAGER META SUBMISSION CHECKLIST
+
+BASIC SETTINGS
+- App display name set to WA Blast Manager
+- Contact email set
+- App icon uploaded as 1024x1024 PNG
+- Privacy Policy URL added
+- Terms of Service URL added
+- User Data Deletion set to Data Deletion Instructions URL
+- App Domains set to your GitHub Pages domain only
+
+GITHUB PAGES URLS
+- privacy.html published
+- terms.html published
+- data-deletion.html published
+
+BUSINESS / TECH PROVIDER
+- Client completes company verification
+- Access verification answers prepared
+- Use case explanation prepared
+
+APP REVIEW PACKAGE
+- Product description prepared
+- Data use explanation prepared
+- Test instructions prepared
+- Screencast recorded
+- Support email confirmed
+
+WHAT TO PASTE INTO META
+- Privacy Policy URL
+- Terms of Service URL
+- Data Deletion Instructions URL
+- App Domain
+- Product description
+- Access verification explanation
+- App review explanation

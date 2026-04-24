@@ -1,0 +1,70 @@
+WA BLAST MANAGER META APP REVIEW RECORDING SCRIPT
+
+Opening
+- Say: "This video demonstrates WA Blast Manager, a desktop app used by a business user to import recipients, prepare WhatsApp campaigns, and manage business messaging data."
+
+Part 1: Open the app
+- Launch WA Blast Manager
+- Show the Dashboard
+- Briefly mention that the app stores campaign settings and logs locally for the business user
+
+Part 2: Import recipients
+- Go to Recipients
+- Click Import Excel
+- Import the sample workbook
+- Show that recipients are loaded with fields like Name, Phone, Company, Client Group, Priority, Message, and Attachment
+- Mention: "These recipient records are provided by the business user and are used only for the messaging workflow."
+
+Part 3: Review and filter data
+- Demonstrate the recipient filters
+- Filter by Client Group
+- Filter by Name or Phone
+- Mention: "The app helps the business manage only its own approved recipient data."
+
+Part 4: Compose messages
+- Go to Compose
+- Show the default message template
+- Add or edit a variable such as {name}
+- Show a per-recipient override if available
+- Mention: "The business user prepares the message content before any send attempt."
+
+Part 5: Attachments
+- Show the default attachment field or a recipient-specific attachment
+- Mention: "Attachments are selected by the business user from their own local files."
+
+Part 6: Sending workflow
+- Go to Send Campaign
+- Show the send options and summary
+- Mention: "The app sends messages only after the business user explicitly reviews and starts the campaign."
+- If safe in your environment, show a test send or demo mode
+
+Part 7: Logs and status
+- Go to Send Logs
+- Show sent, failed, or retry status
+- Mention: "Status information is used only to confirm delivery attempts and troubleshoot messaging issues."
+
+Part 8: Data management and deletion
+- Return to Recipients and point to Clear All
+- Go to Send Logs and point to Clear Logs
+- Say: "Users can delete imported recipients and logs directly inside the app."
+- Open the published data deletion page in a browser
+- Say: "Users can also follow these public deletion instructions or contact support by email."
+
+Closing
+- Say: "WA Blast Manager uses platform data only to provide the business messaging workflow requested by the user. It does not use the data for advertising or resale."
+
+CHECKLIST TO COVER ON CAMERA
+- App launch
+- Dashboard
+- Recipients import
+- Recipient list visible
+- Filters
+- Compose template
+- Personalized variable
+- Attachment field
+- Send Campaign page
+- Send Logs page
+- Clear All
+- Clear Logs
+- Data deletion page in browser
+- Privacy policy page in browser

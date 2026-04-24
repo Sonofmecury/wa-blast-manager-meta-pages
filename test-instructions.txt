@@ -1,0 +1,18 @@
+WA BLAST MANAGER TEST INSTRUCTIONS FOR META REVIEW
+
+1. Launch the WA Blast Manager desktop app.
+2. Open the Recipients page.
+3. Import the provided Excel workbook.
+4. Confirm the imported records appear with Name, Phone, and related fields.
+5. Go to the Compose page and review the default message template.
+6. Optionally edit one recipient’s message or attachment field.
+7. Go to Send Campaign.
+8. Review the campaign summary.
+9. Start a test or controlled send flow as shown in the screen recording.
+10. Open Send Logs to confirm status reporting.
+11. Return to Recipients and use Clear All to remove recipient data.
+12. Open Send Logs and use Clear Logs to remove log data.
+13. Open the published Privacy Policy and Data Deletion pages in a browser for reviewer confirmation.
+
+Reviewer note:
+WA Blast Manager is intended for business-controlled messaging workflows. The user supplies recipient lists and message content, and the app uses platform access only to execute the requested messaging workflow and report delivery status.
