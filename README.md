@@ -40,3 +40,14 @@ then the domain to enter in Meta is:
 - `yourname.github.io`
 
 Do not include `https://` in the App Domains field.
+
+## WhatsApp Webhook
+
+GitHub Pages cannot be used as the WhatsApp callback URL because Meta requires a dynamic HTTPS endpoint that returns `hub.challenge`.
+
+This repo now includes a Vercel-compatible webhook endpoint:
+
+- Callback URL after Vercel deploy: `https://<your-vercel-project>.vercel.app/api/webhook`
+- Verify token: `wa_blast_manager_verify_2026`
+
+See `webhook-setup.md` for the deployment steps.
